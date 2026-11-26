@@ -1,0 +1,10 @@
+from pathlib import Path
+
+UDP_PORT = 9999
+TCP_PORT = 5000
+BROADCAST_INTERVAL = 3
+PEER_TIMEOUT = 10
+DOWNLOAD_DIR = Path("downloads")
+ENCODING = "utf-8"
+MAX_HEADER = 1024
+CHUNK_SIZE = 64 * 1024
