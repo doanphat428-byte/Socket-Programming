@@ -1,4 +1,4 @@
-## Tính năng chính hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+## Tính năng chính 
 
 - **Tự động khám phá Peer (UDP Discovery):** Tự động phát hiện các người dùng khác trong cùng mạng LAN hoặc mạng LAN ảo (như Radmin VPN) mà không cần máy chủ trung tâm (Serverless).
 - **Quản lý trạng thái trực tuyến:** Hỗ trợ chuyển trạng thái `online` / `away` và tự động phát hiện peer để ngắt kết nối khi quá thời gian chờ (`PEER_TIMEOUT`).
